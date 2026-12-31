@@ -46,10 +46,10 @@ Gilmong lets you **walk around inside those dreams, then turn on the sound and d
 
 | Feature | Description |
 |---|---|
-| **A dream for each region** | Visitors in Korea get the poop field and the pig pen, and everyone else gets the golden river. You can also choose the region in the settings. |
+| **A dream for each region** | Visitors in Korea get the poop field, the pig pen and the golden river, and everyone else gets the golden river. You can also choose the region in the settings. |
 | **People around you** | See others in the same space in real time: up to 50 in a space and 10 in a pig pen. |
 | **Transform and play** | Turn into a poop, a pig or a golden fish, and roll, pet and fish. |
-| **Hidden heroes** | Find King Sejong, Shin Saimdang and Admiral Yi Sun-sin in the bushes, then shake hands, carry them or take a selfie. |
+| **Hidden heroes** | Find a hero from your region in the bushes, then shake hands, carry them or take a selfie. Korea has King Sejong, Shin Saimdang and Admiral Yi Sun-sin. Elsewhere there are seven figures from US, Japanese and UK banknotes. |
 | **ASMR** | The sound turns itself off after 15 or 30 minutes. |
 
 ## Details I cared about
